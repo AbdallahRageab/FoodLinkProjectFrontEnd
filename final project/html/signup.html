@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="sign_up">
+    <a href="login.html" class="close"
+      ><i class="fa-solid fa-arrow-left-long"></i
+    ></a>
+    <div class="container_sign_up">
+      <div class="intro_sign_up">
+        <h3>Create Account</h3>
+        <p>Join us in reducing food waste and <br />helping communities</p>
+      </div>
+
+      <div class="chose">
+        <div class="info_chose active" data-type="restaurant">
+          <i class="fa-solid fa-utensils"></i>
+          <h4>Restaurant / Store</h4>
+        </div>
+        <div class="info_chose charity" data-type="charity">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          <h4>charity</h4>
+        </div>
+      </div>
+
+      <!-- start form restaurant -->
+      <form action="" class="form_signup">
+        <div class="input_box">
+          <input type="text" placeholder="Full Name" id="full_name" />
+          <i class="fa-regular fa-user left_icon"></i>
+        </div>
+        <div class="input_box">
+          <input type="email" placeholder="Email Address " id="email" />
+          <i class="fa-regular fa-envelope left_icon"></i>
+        </div>
+        <div class="input_box">
+          <input type="phone" placeholder="Phone Number" id="phone" />
+          <i class="fa-solid fa-phone left_icon"></i>
+        </div>
+        <div class="input_box">
+          <input type="file" placeholder="Profile Image " id="profile_img" />
+        </div>
+        <!-- business_name -->
+        <div class="input_box restaurant_input">
+          <input type="text" placeholder="Business Name " id="business_name" />
+          <i class="fa-regular fa-building left_icon"></i>
+        </div>
+        <!-- business_name -->
+
+        <!-- organization_name -->
+        <div class="input_box hidden charity_input">
+          <input
+            type="text"
+            placeholder="organization name "
+            id="organization_name"
+            name="organization_name"
+          />
+          <i class="fa-regular fa-building left_icon"></i>
+        </div>
+        <!-- organization_name -->
+
+        <!-- License_number -->
+        <div class="input_box hidden charity_input">
+          <input
+            type="text"
+            placeholder="License number "
+            id="License_number"
+            name="license_number"
+          />
+          <i class="fa-regular fa-font-awesome left_icon"></i>
+        </div>
+
+        <!-- BusinessType -->
+        <div class="input_box restaurant_input">
+          <input type="text" placeholder="BusinessType " id="business_type" />
+          <i class="fa-regular fa-font-awesome left_icon"></i>
+        </div>
+        <!-- BusinessType -->
+
+        <!-- License_number -->
+        <div class="input_box">
+          <input type="text" placeholder="Address " id="address" />
+          <i class="fa-regular fa-address-book left_icon"></i>
+        </div>
+
+        <div class="input_box">
+          <input type="password" placeholder="password " id="password" />
+          <i class="fa-regular fa-eye eye_icon right_icon"></i>
+          <i class="fa-solid fa-lock lock_icon left_icon"></i>
+        </div>
+        <button type="button" class="sign_up_btn">Creat Account</button>
+      </form>
+      <!-- end form restaurant -->
+      <!-- end form charity -->
+    </div>
+
+    <script src="../js/sign_up.js"></script>
+  </body>
+</html>

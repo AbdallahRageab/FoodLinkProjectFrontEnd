@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="body_login">
+    <a href="../index.html" class="close"
+      ><i class="fa-solid fa-arrow-left-long"></i
+    ></a>
+    <div class="container_login">
+      <img src="../images/logo.png" alt="logo" class="logo" />
+      <div class="into_logo">
+        <h2>Welcome Back!</h2>
+        <p>Login in to continue your journey</p>
+      </div>
+      <form id="loginForm">
+        <div class="input_box">
+          <input type="text" placeholder="Email" id="email" />
+          <i class="fa-regular fa-user user_icon"></i>
+        </div>
+        <div class="input_box">
+          <input type="password" placeholder="Password" id="password" />
+          <i class="fa-regular fa-eye eye_icon"></i>
+          <i class="fa-solid fa-lock lock_icon"></i>
+        </div>
+
+        <!-- <input type="submit" value="Login" id="" onclick="login()" /> -->
+        <button type="button" class="Login_btn">Login</button>
+        <p class="dont_have_acount_link">
+          Dont have an account ? <a href="signup.html">Sign Up</a>
+        </p>
+      </form>
+    </div>
+    <script src="../js/login.js"></script>
+  </body>
+</html>
